@@ -1,0 +1,6 @@
+secrets.sh
+venv/
+__pycache__/
+*.db
+*.log
+*.bak*
